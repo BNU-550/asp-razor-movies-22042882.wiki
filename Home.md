@@ -18,6 +18,17 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-razor-movies-22042882/tree/master
 
+![Date input](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/date.png)
+
+![Genre input](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/genre.png)
+
+![Ready to create movie input](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/create.png)
+
+![List of four movies](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/listfour.png)
+
+![About to delete movie entry](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/delete.png)
+
+![List after deleting one entry](https://github.com/BNU-550/asp-razor-movies-22042882/blob/master/Pages/listthree.png)
  
 ## Task 2 MVC Movies (8 Marks)
 
