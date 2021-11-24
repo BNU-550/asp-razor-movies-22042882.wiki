@@ -45,8 +45,21 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/22042882/mvc-movies-22042882-new
+
+![Date input](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/datemvc.png)
+
+![Genre input](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/genremvc.png)
+
+![Outside of price range](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/pricemvc.png)
+
+![Ready to create movie input](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/createmvc.png)
+
+![List of four movies](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/listfourmvc.png)
+
+![About to delete movie entry](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/deletemvc.png)
+
+![List after deleting one entry](https://github.com/22042882/mvc-movies-22042882-new/blob/master/Views/movies/listthreemvc.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
