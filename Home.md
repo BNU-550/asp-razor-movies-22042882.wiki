@@ -77,8 +77,8 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/22042882/razor_contoso
+![Razor Contoso page](https://github.com/22042882/razor_contoso/blob/master/Models/razor%20contoso.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
